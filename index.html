@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN THREADS - Camisetas Personalizables</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>URBAN THREADS</h1>
+        <p>Tu estilo, tu diseño. Camisetas 100% personalizables.</p>
+    </header>
+
+    <main>
+        <section class="customizer">
+            <h2>Personaliza tu camiseta</h2>
+
+            <label for="talla">Selecciona la talla:</label>
+            <select id="talla">
+                <option value="S">S - $20</option>
+                <option value="M">M - $22</option>
+                <option value="L">L - $24</option>
+                <option value="XL">XL - $26</option>
+            </select>
+
+            <label for="estampado">Cantidad de estampado:</label>
+            <select id="estampado">
+                <option value="1">1 zona (frente) - +$5</option>
+                <option value="2">2 zonas (frente + espalda) - +$8</option>
+                <option value="3">3 zonas (frente + espalda + manga) - +$12</option>
+            </select>
+
+            <div class="price">
+                <h3>Precio total: <span id="precio">$25</span></h3>
+            </div>
+
+            <button id="comprar">Añadir al carrito</button>
+        </section>
+
+        <section class="gallery">
+            <h2>Galería de diseños</h2>
+            <div class="images">
+                <img src="https://via.placeholder.com/300x300?text=Diseño+1" alt="Diseño 1">
+                <img src="https://via.placeholder.com/300x300?text=Diseño+2" alt="Diseño 2">
+                <img src="https://via.placeholder.com/300x300?text=Diseño+3" alt="Diseño 3">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 URBAN THREADS - Hecho con ❤️ para tu estilo único.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
